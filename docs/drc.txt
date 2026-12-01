@@ -1,0 +1,38 @@
+** Drc report for rescue_line_carrier.kicad_pcb **
+** Created on 2026-12-01T23:00:16+0530 **
+
+** Found 0 DRC violations **
+
+** Found 7 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.0000 mm, 50.0000 mm): Zone [/GND] on B.Cu, priority 0
+    @(87.3000 mm, 95.5000 mm): PTH pad IN- [/GND] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.4650 mm, 141.7000 mm): PTH pad 2 [/GND] of J11
+    @(80.0000 mm, 50.0000 mm): Zone [/GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4988 mm, 105.0000 mm): PTH pad 2 [/GND] of C2
+    @(137.7000 mm, 95.5000 mm): PTH pad OUT- [/GND] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.0000 mm, 50.0000 mm): Zone [/GND] on F.Cu, priority 0
+    @(137.7000 mm, 95.5000 mm): PTH pad OUT- [/GND] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.4988 mm, 108.6512 mm): Track [/VBAT_3S] on F.Cu, length 4.6512 mm
+    @(87.3000 mm, 75.5000 mm): PTH pad IN+ [/VBAT_3S] of U4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.4988 mm, 105.0000 mm): PTH pad 1 [/V_SERVO] of C2
+    @(104.5450 mm, 141.7000 mm): PTH pad 1 [/V_SERVO] of J11
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.7000 mm, 75.5000 mm): PTH pad OUT+ [/V_SERVO] of U4
+    @(122.4988 mm, 105.0000 mm): PTH pad 1 [/V_SERVO] of C2
+
+** Found 0 Footprint errors **
+
+** End of Report **
